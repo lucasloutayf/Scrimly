@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "navigation": "Navigation",
+    "dashboard": "Dashboard",
+    "scrims": "Scrims",
+    "leaderboard": "Leaderboard",
+    "roster": "Roster",
+    "analytics": "Analytics",
+    "settings": "Settings",
+    "help": "Help"
+  },
+  "badges": {
+    "live": "Live",
+    "new": "New"
+  },
+  "sidebar": {
+    "command": "Command",
+    "logout": "Log Out"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize your Scrimly experience",
+    "accountPrefs": "Account Preferences",
+    "email": "Email",
+    "language": "Language",
+    "moreComingSoon": "More settings coming soon…"
+  }
+}
